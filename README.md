@@ -1,4 +1,4 @@
-# Inventory & Order Management System
+## Inventory & Order Management System
 
 A full-stack application for managing products, customers, and orders with real-time inventory tracking.
 
@@ -263,5 +263,6 @@ POST /orders/
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
-#   I n v e n t o r y _ M a n a g e m e n t  
+#   I n v e n t o r y _ M a n a g e m e n t 
+ 
  
